@@ -1,0 +1,19 @@
+{
+    "name": "maxcode/module-city-validation",
+    "description": "EN: Relaxes the Magento 2 customer address city validation so that digits, \"/\", parentheses, typographic apostrophes, periods and commas no longer block checkout. FR : Assouplit la validation de la ville des adresses clients de Magento 2 : chiffres, « / », parenthèses, apostrophes typographiques, points et virgules ne bloquent plus la commande.",
+    "type": "magento2-module",
+    "license": "proprietary",
+    "version": "1.0.0",
+    "keywords": ["magento2", "maxcode", "city", "address", "validation", "checkout", "customer", "ville", "adresse"],
+    "require": {
+        "php": "~8.2.0||~8.3.0||~8.4.0",
+        "magento/framework": "^103.0.8",
+        "magento/module-customer": "*"
+    },
+    "autoload": {
+        "files": ["registration.php"],
+        "psr-4": {
+            "Maxcode\\CityValidation\\": ""
+        }
+    }
+}
